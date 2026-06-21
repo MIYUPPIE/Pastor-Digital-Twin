@@ -1,0 +1,57 @@
+# ── Secrets ────────────────────────────────────────────────────────────────────
+.env
+
+# ── Python / venv ──────────────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Project data (large / regenerated) ────────────────────────────────────────
+data/sermons/
+data/voice_samples/
+data/transcriptions/
+data/knowledge_base/
+data/models/
+outputs/
+
+# ── SadTalker weights & generated video ───────────────────────────────────────
+SadTalker/checkpoints/
+SadTalker/gfpgan/
+SadTalker/.venv/
+SadTalker/results/
+
+# ── Whisper / HuggingFace model cache ─────────────────────────────────────────
+*.pt
+*.pth
+*.safetensors
+*.bin
+!requirements*.txt
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+SadTalker/

@@ -1,0 +1,37 @@
+# ── Core scraping ─────────────────────────────────────────────────────────────
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+feedparser>=6.0
+
+# ── JavaScript-heavy sites (optional but recommended) ─────────────────────────
+selenium>=4.20
+webdriver-manager>=4.0
+
+# ── Audio download progress bar ───────────────────────────────────────────────
+tqdm>=4.66
+
+# ── Audio processing ──────────────────────────────────────────────────────────
+pydub>=0.25           # audio splitting / silence detection (needs ffmpeg system package)
+soundfile>=0.12       # WAV read/write
+
+# ── Speech recognition / transcription ───────────────────────────────────────
+openai-whisper>=20231117   # local Whisper (also installs torch / torchaudio)
+
+# ── Voice cloning TTS ─────────────────────────────────────────────────────────
+chatterbox-tts>=0.1.0     # Resemble AI Chatterbox (zero-shot voice cloning)
+
+# ── AI API client ─────────────────────────────────────────────────────────────
+# Works for both xAI Grok and OpenAI (same SDK, different base_url)
+openai>=1.30
+
+# ── Audio playback ────────────────────────────────────────────────────────────
+sounddevice>=0.4
+# playsound is broken on Python 3.13 – playback handled by sounddevice+soundfile
+
+# ── Config / environment ──────────────────────────────────────────────────────
+python-dotenv>=1.0
+
+# ── Deep learning (GPU recommended, CPU works too) ────────────────────────────
+torch>=2.2
+torchaudio>=2.2
